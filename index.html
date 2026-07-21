@@ -1,0 +1,123 @@
+<script>
+
+document.write("HOLA.");
+document.write("<br>");
+document.write("Mi nombre es Heidi Urbina.");
+document.write("<br>");
+document.write("Soy estudiante de la Licenciatura en Diseño Gráfico y Animación Digital.");
+document.write("<br>");
+document.write("Este programa calcula el área y perímetro de tres figuras geométricas.");
+document.write("<br>");
+document.write("<br>");
+
+
+/*Creo variables*/
+
+var diagonalmayor;
+var diagonalmenor;
+var ladorombo;
+
+/*Pido datos*/
+
+diagonalmayor = prompt("Dame la diagonal mayor del rombo:");
+diagonalmenor = prompt("Dame la diagonal menor del rombo:");
+ladorombo = prompt("Dame el lado del rombo:");
+
+/*Convierto a número*/
+
+diagonalmayor = parseInt(diagonalmayor);
+diagonalmenor = parseInt(diagonalmenor);
+ladorombo = parseInt(ladorombo);
+
+/*Hago operaciones*/
+
+var arearombo = (diagonalmayor * diagonalmenor) / 2;
+var perimetrorombo = ladorombo * 4;
+
+/*Escribo resultados*/
+
+document.write("<b>ROMBO</b>");
+document.write("<br>");
+document.write("Área: ");
+document.write(arearombo);
+document.write("<br>");
+document.write("Perímetro: ");
+document.write(perimetrorombo);
+document.write("<br>");
+document.write("<br>");
+
+
+/*Creo variables*/
+
+var basemayor;
+var basemenor;
+var altura;
+var lado1;
+var lado2;
+
+/*Pido datos*/
+
+basemayor = prompt("Dame la base mayor del trapecio:");
+basemenor = prompt("Dame la base menor del trapecio:");
+altura = prompt("Dame la altura del trapecio:");
+lado1 = prompt("Dame el lado izquierdo:");
+lado2 = prompt("Dame el lado derecho:");
+
+/*Convierto a número*/
+
+basemayor = parseInt(basemayor);
+basemenor = parseInt(basemenor);
+altura = parseInt(altura);
+lado1 = parseInt(lado1);
+lado2 = parseInt(lado2);
+
+/*Hago operaciones*/
+
+var areatrapecio = ((basemayor + basemenor) * altura) / 2;
+var perimetrotrapecio = basemayor + basemenor + lado1 + lado2;
+
+/*Escribo resultados*/
+
+document.write("<b>TRAPECIO</b>");
+document.write("<br>");
+document.write("Área: ");
+document.write(areatrapecio);
+document.write("<br>");
+document.write("Perímetro: ");
+document.write(perimetrotrapecio);
+document.write("<br>");
+document.write("<br>");
+
+
+/*Creo variables*/
+
+var ladopentagono;
+var apotema;
+
+/*Pido datos*/
+
+ladopentagono = prompt("Dame el lado del pentágono:");
+apotema = prompt("Dame el apotema del pentágono:");
+
+/*Convierto a número*/
+
+ladopentagono = parseInt(ladopentagono);
+apotema = parseInt(apotema);
+
+/*Hago operaciones*/
+
+var perimetropentagono = ladopentagono * 5;
+var areapentagono = (perimetropentagono * apotema) / 2;
+
+/*Escribo resultados*/
+
+document.write("<b>PENTÁGONO</b>");
+document.write("<br>");
+document.write("Área: ");
+document.write(areapentagono);
+document.write("<br>");
+document.write("Perímetro: ");
+document.write(perimetropentagono);
+document.write("<br>");
+
+</script>
